@@ -1,1 +1,0 @@
-# Hotel-n-Resort-Management-System
